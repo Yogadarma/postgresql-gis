@@ -1,0 +1,4 @@
+#### Enable Extension di Database
+## Setelah container jalan:
+#CREATE EXTENSION postgis;
+#CREATE EXTENSION timescaledb;

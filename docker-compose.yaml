@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  db:
+    build: .
+    container_name: gps-postgres
+    restart: always
+    environment:
+      POSTGRES_USER: gps_user
+      POSTGRES_PASSWORD: aPAOkm8HugAWk4McEm6el0wo_Y3a5avm
+      POSTGRES_DB: gps_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:
